@@ -1,0 +1,6 @@
+{
+  "name": "Taja Streamer",
+  "description": "All popular streaming platforms in one, with real free streams, Room database watchlist, and a Gemini-powered movie recommendations assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
